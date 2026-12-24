@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CreateX - Game Creation Studio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #090d18;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  background: #101729;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: #48a4ff;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg,#101b38,#172c50);
+}
+
+.hero h1 {
+  font-size: 43px;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #48a4ff;
+}
+
+.hero p {
+  color: #c5d0e0;
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 600px;
+  margin: auto;
+}
+
+button {
+  background: #1685ff;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-top: 25px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0065d5;
+}
+
+section {
+  padding: 60px 7%;
+  text-align: center;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #151f33;
+  padding: 30px 20px;
+  border-radius: 12px;
+  border: 1px solid #263c5c;
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  color: #48a4ff;
+}
+
+.card p {
+  color: #bdc8d9;
+  line-height: 1.6;
+}
+
+footer {
+  background: #101729;
+  padding: 25px;
+  text-align: center;
+  color: #aab5c6;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">CreateX 🎮</div>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Imagine It. <span>Create It.</span></h1>
+  <p>
+    Welcome to CreateX, your game development
+    platform. Learn, design and build your own
+    amazing 2D and 3D games.
+  </p>
+  <button onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">
+    Explore CreateX
+  </button>
+</div>
+
+<section id="features">
+  <h2>What Can You Create?</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>🎮 2D Games</h3>
+      <p>Create exciting 2D games with characters,
+      levels and adventures.</p>
+    </div>
+
+    <div class="card">
+      <h3>🌍 3D Games</h3>
+      <p>Build amazing 3D worlds, environments
+      and characters.</p>
+    </div>
+
+    <div class="card">
+      <h3>💻 Coding Studio</h3>
+      <p>Write code and learn programming
+      while developing your games.</p>
+    </div>
+
+    <div class="card">
+      <h3>🧩 Drag & Drop</h3>
+      <p>Build games by placing objects
+      without writing code.</p>
+    </div>
+
+    <div class="card">
+      <h3>🤖 AI Game Tutor</h3>
+      <p>Get step-by-step lessons and guidance
+      from your AI game development tutor.</p>
+    </div>
+
+    <div class="card">
+      <h3>🚀 Publish Games</h3>
+      <p>Share your completed games
+      with other players.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="about">
+  <h2>About CreateX</h2>
+  <p>
+    CreateX is a platform where creativity meets
+    technology. Our mission is to help everyone
+    learn how to create their own games.
+  </p>
+</section>
+
+<footer>
+  © 2026 CreateX. Imagine. Create. Play.
+</footer>
+
+</body>
+</html>
